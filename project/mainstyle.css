@@ -1,0 +1,113 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #fff;
+    }
+
+    /* Full header */
+    header {
+      height: 100vh; /* full screen */
+      display: flex;
+      flex-direction: column; /* stack navbar on top, content below */
+    }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 60px;
+      background: #222;
+      border-bottom: 2px solid #f39c12;
+    }
+
+    .logo {
+      font-size: 30px;  /* bigger logo */
+      font-weight: bold;
+      color: white;
+      text-decoration: none;
+      border: 3px solid grey;
+      border-radius: 10px;
+      padding: 15px;
+
+    }
+
+    .logo:hover {
+      color: #f39c12;
+      transform: scale(1.2);  /* zoom slightly */
+      text-shadow: 0 0 10px #ffffff;
+      transition: all 0.3s ease;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 30px;   /* more space between links */
+      border: 2px solid grey;
+      border-radius: 20px;
+      padding: 12px 25px;
+    }
+
+    .nav-links li a {
+      text-decoration: none;
+      color: #fff;
+      font-size: 20px;  /* bigger font */
+      transition: color 0.3s;
+    }
+
+    .nav-links :hover {
+      color: #f39c12;
+      transform: scale(1.2);  /* zoom slightly */
+      text-shadow: 0 0 10px #ffffff;
+      transition: all 0.3s ease;    
+
+    }
+
+    /* Content below navbar */
+    .content {
+      background-color: #111;
+      flex: 1; /* take remaining space */
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 40px 60px;
+    }
+
+    .left {
+      flex: 1;
+    }
+
+    .left h1 {
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+
+    .left p {
+      font-size: 20px;
+      line-height: 1.5;
+      max-width: 500px;
+    }
+
+    .right {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+    }
+
+    .right img {
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #f39c12;
+    }
+

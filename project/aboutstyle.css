@@ -1,0 +1,99 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body */
+body {
+  background: #111;
+  color: #eee;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #222;
+  padding: 15px 40px;
+  border-bottom: 2px solid #f39c12;
+}
+
+nav .logo {
+  font-size: 30px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+  border: 3px solid grey;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.logo:hover{
+  color: #f39c12;
+  transform: scale(1.2);  /* zoom slightly */
+  text-shadow: 0 0 10px #ffffff;
+  transition: all 0.3s ease;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  border: 2px solid grey;
+  border-radius: 20px;
+  padding: 12px 25px;
+}
+
+.nav-links a{
+  text-decoration: none;
+  color: #eee;
+  font-size: 20px;
+  transition: color 0.3s;
+}
+
+.nav-links :hover {
+  color: #f39c12;
+  transform: scale(1.2);  /* zoom slightly */
+  text-shadow: 0 0 10px #ffffff;
+  transition: all 0.3s ease;  
+}
+
+/* About Section */
+.about-header {
+  font-size: 36px;
+  margin: 40px 0 20px;
+  color: #f39c12;
+  text-align: center;
+}
+
+p {
+  max-width: 800px;
+  margin: 0 auto 20px;
+  font-size: 18px;
+  text-align: center;
+  color: #ddd;
+}
+
+/* Highlighted text */
+strong {
+  color: #f1c40f;
+}
+
+
+/* Smooth hover effect for links in text (if any later) */
+p em{
+  color: #3498db;
+  text-decoration: none;
+}
+
+p em:hover {
+  text-decoration: underline;
+}
+
+
